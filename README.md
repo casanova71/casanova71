@@ -10,7 +10,6 @@ I'm an aspiring Machine Learning Engineer with hands-on experience in AI, deep l
 
 - 📍 **Location:** Thane, India
 - 📧 **Email:** archi4play@gmail.com
-- 📱 **Phone:** +91 8928729627
 - 🎓 **Education:** B.E. in Artificial Intelligence & Data Science (2023-2026)
 
 ---
