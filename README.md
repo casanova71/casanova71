@@ -53,7 +53,7 @@ I'm an aspiring Machine Learning Engineer with hands-on experience in AI, deep l
 - Agentic neuro-symbolic legal assistant built with a LangGraph ReAct router and Hybrid RAG (MiniLM-L6-v2 + Pinecone)
 - Powered by Llama-3.3-70B on Modal Labs H200, with CrPC override logic and PII redaction via spaCy
 - Delivered bail outcome prediction (ensemble classifiers), transformer-based case summarization (70% reduction in research time), and a vector-DB chatbot with precedent retrieval
-- Presented at ICCIET 2026; accepted for publication in a Taylor & Francis Scopus-indexed journal
+- Presented at ICCIET 2026; accepted for publication in a IEEE.
 - **Tech Stack:** LangGraph, Hybrid RAG, Pinecone, Llama-3.3-70B, Modal Labs, spaCy
 
 [🔗 View Project](#)
