@@ -27,6 +27,7 @@ I'm an aspiring Machine Learning Engineer with hands-on experience in AI, deep l
 - **Machine Learning:** LSTM, Transformers, Predictive Modeling
 - **Deep Learning:** Neural Networks, Computer Vision
 - **NLP:** Text Processing, spaCy, Language Understanding
+- **Agentic AI:** LangGraph, ReAct agents, RAG (Retrieval-Augmented Generation)
 - **Libraries:** NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch
 - **Computer Vision:** OpenCV, MediaPipe
 - **Model Optimization:** Hyperparameter tuning with Optuna, SHAP for interpretability
@@ -39,13 +40,23 @@ I'm an aspiring Machine Learning Engineer with hands-on experience in AI, deep l
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ### Databases & Cloud
-- **Databases:** SQLite, Firebase Realtime Database
-- **Cloud:** Firebase, Google Cloud Platform
+- **Databases:** SQLite, Firebase Realtime Database, Pinecone (Vector DB)
+- **Cloud:** Firebase, Google Cloud Platform, AWS, Modal Labs
 - **Deployment:** Streamlit
 
 ---
 
 ## 🔥 Featured Projects
+
+### ⚖️ VerdictAI - Legal Intelligence Platform
+**Published Research — Taylor & Francis (Scopus-indexed)**
+- Agentic neuro-symbolic legal assistant built with a LangGraph ReAct router and Hybrid RAG (MiniLM-L6-v2 + Pinecone)
+- Powered by Llama-3.3-70B on Modal Labs H200, with CrPC override logic and PII redaction via spaCy
+- Delivered bail outcome prediction (ensemble classifiers), transformer-based case summarization (70% reduction in research time), and a vector-DB chatbot with precedent retrieval
+- Presented at ICCIET 2026; accepted for publication in a Taylor & Francis Scopus-indexed journal
+- **Tech Stack:** LangGraph, Hybrid RAG, Pinecone, Llama-3.3-70B, Modal Labs, spaCy
+
+[🔗 View Project](#)
 
 ### 📊 Customer Churn Prediction
 **May 2025 - Jun 2025**
@@ -135,12 +146,3 @@ I'm always excited to collaborate on interesting projects, discuss AI/ML innovat
 
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:archi4play@gmail.com)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=notion&logoColor=white)](#)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yourusername)
-
----
-
-⭐ **Fun Fact:** I believe in the power of AI to solve real-world problems and make technology more accessible to everyone!
-
----
-
-*"Innovation distinguishes between a leader and a follower." - Steve Jobs*
